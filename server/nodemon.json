@@ -1,0 +1,11 @@
+{
+  "watch": ["index.js", "routes", "middleware", "controllers"],
+  "ext": "js",
+  "ignore": ["node_modules"],
+  "delay": 500,
+  "env": {
+    "NODE_ENV": "development"
+  },
+  "exec": "node",
+  "verbose": true
+}
